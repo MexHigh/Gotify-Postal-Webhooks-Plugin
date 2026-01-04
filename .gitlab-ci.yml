@@ -11,7 +11,7 @@ variables:
 
 test-plugin:
   stage: test
-  image: golang:1.23.0
+  image: golang:1.25.1
   script:
     - go mod tidy
     - go test -cover
